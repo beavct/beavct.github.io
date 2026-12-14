@@ -39,6 +39,6 @@ Este trabalho propõe a migração de dados geoespaciais para uma arquitetura ba
 
 - 📄 [Proposta](/tcc/Proposta_de_TCC.pdf)
 - 📄 [Pôster](/tcc/poster.pdf)
-- 📄 [Monografica](/Proposta_de_TCC.pdf)
+- 📄 [Monografia](/tcc/tese.pdf)
 - 📄 [Repositório no Github](https://github.com/beavct/mac0499-tcc)
 - 📄 [Slides](/tcc/Apresentação_TCC___Beatriz%20(2).pdf)
